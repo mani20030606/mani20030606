@@ -33,25 +33,7 @@ I'm an AI/ML and Computer Vision Engineer passionate about transforming research
 
 <div align="center">
 
-### Languages & Frameworks
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,fastapi,flask,docker,git&theme=dark" />
-
-### AI / Computer Vision
-
-<img src="https://img.shields.io/badge/YOLO-Object%20Detection-B8892B?style=for-the-badge&labelColor=111111" />
-<img src="https://img.shields.io/badge/SAM-Image%20Segmentation-B8892B?style=for-the-badge&labelColor=111111" />
-<img src="https://img.shields.io/badge/ONNX-Model%20Interoperability-B8892B?style=for-the-badge&labelColor=111111" />
-<img src="https://img.shields.io/badge/TFLite-Edge%20AI-B8892B?style=for-the-badge&labelColor=111111" />
-<img src="https://img.shields.io/badge/OpenCV-Image%20Processing-B8892B?style=for-the-badge&labelColor=111111" />
-<img src="https://img.shields.io/badge/ArUco-Geometric%20Vision-B8892B?style=for-the-badge&labelColor=111111" />
-
-### Generative AI & Data
-
-<img src="https://skillicons.dev/icons?i=neo4j,mongodb,postgres&theme=dark" />
-<img src="https://img.shields.io/badge/Hugging%20Face-Models-B8892B?style=for-the-badge&labelColor=111111" />
-<img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-B8892B?style=for-the-badge&labelColor=111111" />
-<img src="https://img.shields.io/badge/Ollama-Local%20LLMs-B8892B?style=for-the-badge&labelColor=111111" />
+<img src="arsenal.svg" width="100%" alt="Tech stack: Python, PyTorch, TensorFlow, FastAPI, Flask, Docker, Git, YOLO, SAM, ONNX, TFLite, OpenCV, ArUco, Neo4j, MongoDB, PostgreSQL, Hugging Face, ChromaDB, Ollama" />
 
 </div>
 
