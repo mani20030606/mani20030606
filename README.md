@@ -99,12 +99,6 @@ A computer vision-based road safety system designed to identify potential hazard
 
 ## `04` / GITHUB ANALYTICS
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mani20030606&show_icons=true&hide_border=true&count_private=true&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=F0D27A" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mani20030606&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&text_color=F0D27A" />
-
-<br/><br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=mani20030606&hide_border=true&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakNum=F0D27A&sideNums=F0D27A&currStreakLabel=D4AF37&sideLabels=D4AF37&dates=D4AF37" />
 
